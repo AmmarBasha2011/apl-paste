@@ -1,20 +1,20 @@
 {
-  "name": "paste",
-  "package": "Paste",
-  "version": "1.0.0",
-  "title": "مكتبة paste — مكتبة paste للغة APL للغة APL",
-  "description": "مكتبة paste للغة APL. كلمات عربية للغة APL تلف حزمة paste.",
-  "entry": "paste_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "Paste"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "paste"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-paste"
+ "name": "paste",
+ "package": "Paste",
+ "version": "1.0.0",
+ "title": "مكتبة paste للغة APL",
+ "description": "مكتبة paste للغة APL. كلمات عربية للغة APL تلف حزمة paste.",
+ "entry": "paste_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "Paste"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "paste"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-paste"
 }
